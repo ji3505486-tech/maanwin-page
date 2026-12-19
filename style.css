@@ -5,5 +5,5 @@
 @media(prefers-reduced-motion:reduce){.access-btn{animation:none}}
 @keyframes logoZoomPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
 @keyframes logoColorCycle{0%,100%{filter:drop-shadow(0 8px 14px #ff3030aa)}20%{filter:drop-shadow(0 8px 16px #168bffff)}40%{filter:drop-shadow(0 8px 16px #21e65aaa)}60%{filter:drop-shadow(0 8px 16px #c43affaa)}80%{filter:drop-shadow(0 8px 16px #ffb52aaa)}}
-.logo{animation:logoZoomPulse 2.2s ease-in-out infinite,logoColorCycle 6s linear infinite;transform-origin:center;will-change:transform,filter}
+.logo{animation:logoZoomPulse 2.2s ease-in-out infinite,logoColorCycle 3s linear infinite;transform-origin:center;will-change:transform,filter}
 @media(prefers-reduced-motion:reduce){.logo{animation:none}}
