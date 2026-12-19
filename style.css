@@ -3,6 +3,7 @@
 @keyframes accessZoomPulse{0%,100%{transform:scale(1);box-shadow:0 5px 20px #e51d2644}50%{transform:scale(1.055);box-shadow:0 8px 27px #ff343c88}}
 .access-btn{animation:accessZoomPulse 1.8s ease-in-out infinite;transform-origin:center;will-change:transform}
 @media(prefers-reduced-motion:reduce){.access-btn{animation:none}}
-@keyframes logoZoomPulse{0%,100%{transform:scale(1);filter:drop-shadow(0 8px 12px #1b65ff55)}50%{transform:scale(1.07);filter:drop-shadow(0 10px 18px #287cff99)}}
-.logo{animation:logoZoomPulse 2.2s ease-in-out infinite;transform-origin:center;will-change:transform}
+@keyframes logoZoomPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes logoColorCycle{0%,100%{filter:drop-shadow(0 8px 14px #ff3030aa)}20%{filter:drop-shadow(0 8px 16px #168bffff)}40%{filter:drop-shadow(0 8px 16px #21e65aaa)}60%{filter:drop-shadow(0 8px 16px #c43affaa)}80%{filter:drop-shadow(0 8px 16px #ffb52aaa)}}
+.logo{animation:logoZoomPulse 2.2s ease-in-out infinite,logoColorCycle 6s linear infinite;transform-origin:center;will-change:transform,filter}
 @media(prefers-reduced-motion:reduce){.logo{animation:none}}
