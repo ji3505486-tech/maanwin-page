@@ -7,3 +7,4 @@
 @keyframes logoColorCycle{0%,100%{filter:drop-shadow(0 8px 14px #ff3030aa)}20%{filter:drop-shadow(0 8px 16px #168bffff)}40%{filter:drop-shadow(0 8px 16px #21e65aaa)}60%{filter:drop-shadow(0 8px 16px #c43affaa)}80%{filter:drop-shadow(0 8px 16px #ffb52aaa)}}
 .logo{animation:logoZoomPulse 2.2s ease-in-out infinite,logoColorCycle 3s linear infinite;transform-origin:center;will-change:transform,filter}
 @media(prefers-reduced-motion:reduce){.logo{animation:none}}
+.green-bolt{filter:hue-rotate(75deg) saturate(1.8);text-shadow:0 0 12px #20e65a;}
