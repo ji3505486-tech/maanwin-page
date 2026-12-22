@@ -29,3 +29,31 @@
 }
 .card:not(.download-card) .feature small{color:#555555}
 .card:not(.download-card) .rule{background:#cccccc}
+
+/* Second page: preserve all text and layout; switch dark surfaces to white */
+.download-card{
+  background:#ffffff;
+  color:#151515;
+  border:1px solid #ef2028;
+  box-shadow:0 18px 48px #0002,0 0 20px #ef202822;
+}
+.download-card .version,
+.download-card .tagline,
+.download-card .intro,
+.download-card .download-note,
+.download-card footer,
+.download-card footer small{color:#222}
+.download-card .feature{
+  background:#ffffff;
+  border-color:#cccccc;
+  color:#111111;
+}
+.download-card .feature small{color:#555555}
+.download-card .file-panel{
+  background:#ffffff;
+  border-color:#cccccc;
+  color:#111111;
+}
+.download-card .file-info small{color:#555555}
+.download-card .rule{background:#cccccc}
+.download-card .back-link{color:#333333}
