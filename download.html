@@ -27,7 +27,7 @@ document.querySelector('a.download-action')?.addEventListener('click', function 
     progressValue.textContent = percent + '%';
     progressFill.style.width = percent + '%';
     if (percent >= 100) clearInterval(progressTimer);
-  }, 45);
+  }, 20);
 });
 /* Prevent accidental rapid repeat taps without intercepting the file download. */
 document.addEventListener('click', function (event) {
