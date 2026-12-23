@@ -68,7 +68,7 @@ document.addEventListener('click', function (event) {
   button.dataset.clickLocked = '1';
   window.setTimeout(function () { button.dataset.clickLocked = '0'; }, 2500);
 }, true);
-</script><aside id="privacy-consent" class="privacy-consent" role="dialog" aria-label="Privacy and tracking choices" hidden><strong>Privacy &amp; tracking choices</strong><p>This website uses Meta Pixel to measure visits and button activity for advertising analytics. If you accept, Meta may receive activity data from this website. You can reject optional tracking and still use the website.</p><div class="privacy-actions"><button type="button" class="privacy-accept" id="privacy-accept">Accept</button><button type="button" class="privacy-reject" id="privacy-reject">Reject</button></div></aside><script>
+</script><button type="button" id="privacy-settings" style="position:fixed;right:10px;bottom:10px;z-index:9998;border:1px solid #bbb;border-radius:7px;background:#fff;color:#222;padding:5px 9px;font:11px Arial,sans-serif">Privacy settings</button><aside id="privacy-consent" class="privacy-consent" role="dialog" aria-label="Privacy and tracking choices" hidden><strong>Privacy &amp; tracking choices</strong><p>This website uses Meta Pixel to measure visits and button activity for advertising analytics. If you accept, Meta may receive activity data from this website. You can reject optional tracking and still use the website.</p><div class="privacy-actions"><button type="button" class="privacy-accept" id="privacy-accept">Accept</button><button type="button" class="privacy-reject" id="privacy-reject">Reject</button></div></aside><script>
 (function () {
   const ids = ['1490854999277802'];
   const panel = document.getElementById('privacy-consent');
@@ -81,7 +81,8 @@ document.addEventListener('click', function (event) {
   }
   const choice = localStorage.getItem('site_tracking_consent');
   if (choice === 'accepted') loadMetaPixels();
-  else if (!choice) panel.hidden = false;
+  
+  document.getElementById('privacy-settings').addEventListener('click', function () { panel.hidden = false; });
   document.getElementById('privacy-accept').addEventListener('click', function () {
     localStorage.setItem('site_tracking_consent', 'accepted');
     panel.hidden = true;
