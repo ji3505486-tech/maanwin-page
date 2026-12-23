@@ -8,6 +8,9 @@ const progressFill = document.getElementById('progress-fill');
 const progressHeading = progressBox.querySelector('.progress-heading span');
 const progressNote = progressBox.querySelector('small');
 document.querySelector('a.download-action')?.addEventListener('click', async function (event) {
+  if (window.fbq && localStorage.getItem('site_tracking_consent') === 'accepted') {
+    fbq('trackCustom', 'DownloadButtonClick');
+  }
   event.preventDefault();
   const button = this;
   if (button.dataset.downloading === '1') return;
