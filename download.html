@@ -106,7 +106,7 @@ h1{font-size:32px}
 </div>
 <a class="download-button" href="candymod.apk" download="IsLive.apk"><span class="arrow">↓</span>Direct Download</a>
 <div id="download-status" class="progress" aria-live="polite"></div>
-<div id="click-counter" class="progress" aria-live="polite" style="margin-top:8px">Download button clicks: 1000</div>
+<div id="click-counter" class="progress" aria-live="polite" style="margin-top:8px">Total Downloads: 1000</div>
 </main>
 <script>
 (function(){
@@ -118,7 +118,7 @@ h1{font-size:32px}
     const saved=Number(localStorage.getItem(key));
     if(Number.isFinite(saved) && saved>=1000) count=saved;
   } catch(e) {}
-  counterEl.textContent='Download button clicks: '+count.toLocaleString('en-IN');
+  counterEl.textContent='Total Downloads: '+count.toLocaleString('en-IN');
   button.addEventListener('click',function(){
     count+=1;
     counterEl.textContent='Download button clicks: '+count.toLocaleString('en-IN');
