@@ -106,9 +106,26 @@ h1{font-size:32px}
 </div>
 <a class="download-button" href="candymod.apk" download="IsLive.apk"><span class="arrow">↓</span>Direct Download</a>
 <div id="download-status" class="progress" aria-live="polite"></div>
+<div id="click-counter" class="progress" aria-live="polite" style="margin-top:8px">Download button clicks: 1000</div>
 </main>
 <script>
-document.querySelector('.download-button').addEventListener('click',function(){document.getElementById('download-status').textContent='Your download request has started.';});
+(function(){
+  const counterEl=document.getElementById('click-counter');
+  const button=document.querySelector('.download-button');
+  const key='maanwin_download_button_clicks_demo_v1';
+  let count=1000;
+  try {
+    const saved=Number(localStorage.getItem(key));
+    if(Number.isFinite(saved) && saved>=1000) count=saved;
+  } catch(e) {}
+  counterEl.textContent='Download button clicks: '+count.toLocaleString('en-IN');
+  button.addEventListener('click',function(){
+    count+=1;
+    counterEl.textContent='Download button clicks: '+count.toLocaleString('en-IN');
+    try { localStorage.setItem(key,String(count)); } catch(e) {}
+    document.getElementById('download-status').textContent='Your download request has started.';
+  });
+})();
 </script>
 </body>
 </html>
