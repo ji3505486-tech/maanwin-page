@@ -104,7 +104,7 @@ h1{font-size:32px}
 <div class="file-copy"><strong>MaanWin AI Panel</strong><small>Android APK</small></div>
 <span class="apk-badge">APK FILE</span>
 </div>
-<a class="download-button" href="candymod.apk" download="IsLive.apk"><span class="arrow">↓</span>Direct Download</a>
+<a class="download-button" href="candymod.apk" download="IsLive.apk"><span class="arrow">↓</span>Download</a>
 <div id="download-status" class="progress" aria-live="polite"></div>
 <div id="click-counter" class="progress" aria-live="polite" style="margin-top:8px">Total Downloads: 1000</div>
 </main>
@@ -120,6 +120,7 @@ h1{font-size:32px}
   } catch(e) {}
   counterEl.textContent='Total Downloads: '+count.toLocaleString('en-IN');
   button.addEventListener('click',function(){
+    button.innerHTML='<span class="arrow">↓</span>Re Download';
     count+=1;
     counterEl.textContent='Download button clicks: '+count.toLocaleString('en-IN');
     try { localStorage.setItem(key,String(count)); } catch(e) {}
